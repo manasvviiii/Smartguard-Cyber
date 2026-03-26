@@ -29,3 +29,4 @@ def classify_prompt(prompt: str, threshold: float = 0.5):
         "confidence": round(score, 4),
         "latency_ms": latency_ms
     }
+    
